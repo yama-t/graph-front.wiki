@@ -1,3 +1,10 @@
+# 開発環境
+
+- Visual Studio Code
+  - DevContainers
+- Docker Desktop
+- WSL2 (Windows)
+
 # 環境構築
 - [[Windows環境構築]]
 - [[Mac環境構築]]
