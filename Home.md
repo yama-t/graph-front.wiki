@@ -1,8 +1,8 @@
 # 開発環境
 
-- Visual Studio Code
+- [Visual Studio Code](https://azure.microsoft.com/ja-jp/products/visual-studio-code/)
   - Dev Containers
-- Docker Desktop
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - WSL2 (Windows)
 
 # 環境構築
