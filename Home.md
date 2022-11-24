@@ -1,7 +1,7 @@
 # 開発環境
 
 - Visual Studio Code
-  - DevContainers
+  - Dev Containers
 - Docker Desktop
 - WSL2 (Windows)
 
