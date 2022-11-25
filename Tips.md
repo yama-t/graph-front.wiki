@@ -1,4 +1,12 @@
+# React
+公式：https://ja.reactjs.org/docs/hello-world.html
+
+- [React:関数コンポーネントとクラスコンポーネントの違い](https://www.twilio.com/blog/react-choose-functional-components-jp)
+- [Vite + React で path alias を使いたい！](https://chaika.hatenablog.com/entry/2022/05/14/083000)
+
 # GitHub Actions
+公式：https://docs.github.com/ja/actions
+
 - [カスタムワークフローで GitHub Pages デプロイが可能に](https://developer.mamezou-tech.com/blogs/2022/09/08/github-pages-new-deploy-method/)
 - [GitHub Actions のトリガーで任意のファイルやフォルダーを指定する・除外する (Paths フィルター)](https://blog.beachside.dev/entry/2022/04/19/191500)
 - [github actionsのartifactsを使ってuploadしたファイルを別jobで呼び出す](https://zenn.dev/jordan/articles/b6c1e905adab31)
