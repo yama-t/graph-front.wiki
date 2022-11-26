@@ -3,6 +3,7 @@
 
 - [React:関数コンポーネントとクラスコンポーネントの違い](https://www.twilio.com/blog/react-choose-functional-components-jp)
 - [Vite + React で path alias を使いたい！](https://chaika.hatenablog.com/entry/2022/05/14/083000)
+- [create-react-appで作成したプロジェクトにimportのaliasを設定する](https://zukucode.com/2021/06/react-create-app-import-alias.html)
 
 # GitHub Actions
 公式：https://docs.github.com/ja/actions
