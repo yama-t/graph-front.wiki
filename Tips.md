@@ -1,3 +1,6 @@
+# Vite
+- [Vite 環境で index.html から環境変数を参照する](https://dev.classmethod.jp/articles/vite-index-html-read-env-variables/)
+
 # React
 公式：https://ja.reactjs.org/docs/hello-world.html
 
