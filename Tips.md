@@ -1,3 +1,10 @@
+# VSCode
+## Restart Server
+`Ctrl + Shift + P`で出てくるコマンドで言語周りのサーバーを再起動できる。  
+コード補完関係の設定を変更した後、適用されない場合は試してみること。
+
+![restart_server](https://user-images.githubusercontent.com/7401408/204092788-3ad73fb7-fd98-44ca-80f7-a427c2879916.png)
+
 # Vite
 公式：https://ja.vitejs.dev/guide/
 - [Vite 環境で index.html から環境変数を参照する](https://dev.classmethod.jp/articles/vite-index-html-read-env-variables/)
