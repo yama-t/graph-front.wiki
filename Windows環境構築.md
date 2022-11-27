@@ -1,4 +1,13 @@
 # WSL2のインストール
+## Microsoft Storeからのインストール（正式版）
+- [Windows Subsystem for Linux](https://apps.microsoft.com/store/detail/windows-subsystem-for-linux/9P9TQF7MRM4R?hl=ja-jp&gl=jp)
+
+インストール後、「PowerShellでのインストール」記載のリンク先を参考に下記の設定を行ってください。
+
+- Ubuntuの設定
+- Windows Terminalのインストール
+
+## PowerShellでのインストール（旧版）
 下記のリンクを参考にインストールしてください。
 - [WSL2のインストールと分かりやすく解説【Windows10/11】](https://chigusa-web.com/blog/wsl2-win11/)
 
