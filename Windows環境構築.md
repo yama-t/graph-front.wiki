@@ -3,6 +3,7 @@
 - [Windows Subsystem for Linux](https://apps.microsoft.com/store/detail/windows-subsystem-for-linux/9P9TQF7MRM4R?hl=ja-jp&gl=jp)
 
 インストール後、「PowerShellでのインストール」記載のリンク先を参考に下記の設定を行ってください。
+なお、PowerShellでのインストール後、Microsoft Storeからインストールするとバージョンアップされます。
 
 - Ubuntuの設定
 - Windows Terminalのインストール
