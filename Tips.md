@@ -5,6 +5,12 @@
 
 ![restart_server](https://user-images.githubusercontent.com/7401408/204092788-3ad73fb7-fd98-44ca-80f7-a427c2879916.png)
 
+# TypeScript
+## 型定義
+自作のものはグローバルに読み込ませるより、必要な時にだけ読み込ませる方が良い。
+- [TypeScriptでグローバルな型定義ファイルを用意する](https://zenn.dev/fagai/articles/7f76a3b3b5a415)
+- [自作の型定義ファイルに ".d.ts" と付けない方がいい](https://techlab.q-co.jp/articles/category/TypeScript/)
+
 # Vite
 公式：https://ja.vitejs.dev/guide/
 - [Vite 環境で index.html から環境変数を参照する](https://dev.classmethod.jp/articles/vite-index-html-read-env-variables/)
@@ -18,11 +24,8 @@
 - [Vite + React で path alias を使いたい！](https://chaika.hatenablog.com/entry/2022/05/14/083000)
 - [create-react-appで作成したプロジェクトにimportのaliasを設定する](https://zukucode.com/2021/06/react-create-app-import-alias.html)
 
-# TypeScript
-## 型定義
-自作のものはグローバルに読み込ませるより、必要な時にだけ読み込ませる方が良い。
-- [TypeScriptでグローバルな型定義ファイルを用意する](https://zenn.dev/fagai/articles/7f76a3b3b5a415)
-- [自作の型定義ファイルに ".d.ts" と付けない方がいい](https://techlab.q-co.jp/articles/category/TypeScript/)
+# Highcharts
+- [highcharts Y軸タイトルを上部に水平に記述する](http://norinoritakanori.blog90.fc2.com/blog-entry-520.html?sp)
 
 # GitHub Actions
 公式：https://docs.github.com/ja/actions
