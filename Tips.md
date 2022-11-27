@@ -34,5 +34,6 @@
 - [GitHub Actions のトリガーで任意のファイルやフォルダーを指定する・除外する (Paths フィルター)](https://blog.beachside.dev/entry/2022/04/19/191500)
 - [github actionsのartifactsを使ってuploadしたファイルを別jobで呼び出す](https://zenn.dev/jordan/articles/b6c1e905adab31)
 
+## if文
 - [ifelseやswitch文のようにGitHub Actionsのステップの実行を制御したい](https://budougumi0617.github.io/2020/11/21/execute_steps_with_iflese_in_github_actions/)
 - [[GitHub Actions] branch conditional](https://github.com/orgs/community/discussions/26349)（if分岐でブランチを条件にする場合の記述について）
