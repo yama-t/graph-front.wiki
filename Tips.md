@@ -6,6 +6,8 @@
 ![restart_server](https://user-images.githubusercontent.com/7401408/204092788-3ad73fb7-fd98-44ca-80f7-a427c2879916.png)
 
 # TypeScript
+- [オプショナルチェーン (optional chaining)](https://typescriptbook.jp/reference/values-types-variables/object/optional-chaining)
+
 ## 型定義
 自作のものはグローバルに読み込ませるより、必要な時にだけ読み込ませる方が良い。
 - [TypeScriptでグローバルな型定義ファイルを用意する](https://zenn.dev/fagai/articles/7f76a3b3b5a415)
