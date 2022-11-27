@@ -18,6 +18,12 @@
 - [Vite + React で path alias を使いたい！](https://chaika.hatenablog.com/entry/2022/05/14/083000)
 - [create-react-appで作成したプロジェクトにimportのaliasを設定する](https://zukucode.com/2021/06/react-create-app-import-alias.html)
 
+# TypeScript
+## 型定義
+自作のものはグローバルに読み込ませるより、必要な時にだけ読み込ませる方が良い。
+- [TypeScriptでグローバルな型定義ファイルを用意する](https://zenn.dev/fagai/articles/7f76a3b3b5a415)
+- [自作の型定義ファイルに ".d.ts" と付けない方がいい](https://techlab.q-co.jp/articles/category/TypeScript/)
+
 # GitHub Actions
 公式：https://docs.github.com/ja/actions
 
