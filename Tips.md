@@ -5,6 +5,9 @@
 
 ![restart_server](https://user-images.githubusercontent.com/7401408/204092788-3ad73fb7-fd98-44ca-80f7-a427c2879916.png)
 
+# JavaScript
+- [JavaScript の Array.some と Array.includes の使い分け、値・参照型の動作の違い](https://qiita.com/Nossa/items/4a425e57ec4b7eedb7cb#:~:text=includes%20%E3%81%AF%E7%89%B9%E5%AE%9A%E3%81%AE%E8%A6%81%E7%B4%A0,Copied!&text=some%20%E3%81%AF%E9%85%8D%E5%88%97%E3%81%AE%E5%B0%91%E3%81%AA%E3%81%8F%E3%81%A8%E3%82%82,true%20%2F%20false%20%E3%81%A7%E8%BF%94%E3%81%97%E3%81%BE%E3%81%99%E3%80%82)
+
 # TypeScript
 - [オプショナルチェーン (optional chaining)](https://typescriptbook.jp/reference/values-types-variables/object/optional-chaining)
 
