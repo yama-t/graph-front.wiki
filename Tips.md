@@ -30,7 +30,10 @@
 - [create-react-appで作成したプロジェクトにimportのaliasを設定する](https://zukucode.com/2021/06/react-create-app-import-alias.html)
 
 # Highcharts
+公式：https://www.highcharts.com/docs/chart-concepts/understanding-highcharts
+
 - [highcharts Y軸タイトルを上部に水平に記述する](http://norinoritakanori.blog90.fc2.com/blog-entry-520.html?sp)
+- [Highchartsメモ](https://ryotah.hatenablog.com/entry/2017/07/23/103019)
 
 # GitHub Actions
 公式：https://docs.github.com/ja/actions
