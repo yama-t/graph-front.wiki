@@ -30,6 +30,7 @@
 - [Vite + React で path alias を使いたい！](https://chaika.hatenablog.com/entry/2022/05/14/083000)
 - [create-react-appで作成したプロジェクトにimportのaliasを設定する](https://zukucode.com/2021/06/react-create-app-import-alias.html)
 - [react-helmetでサイトにHeadタグをつける](https://zenn.dev/mgmgshake/articles/83d6865486c331)
+- [react-helmetを設定したらWarning: Using UNSAFE_componentWillMount in strict mode is not recommended and may indicate bugs in your code.と怒られた](https://qiita.com/akifumii/items/5779955e2227eeca0a9b)
 
 # Highcharts
 公式：https://www.highcharts.com/docs/chart-concepts/understanding-highcharts
