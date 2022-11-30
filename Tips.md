@@ -33,6 +33,9 @@
 - [react-helmetを設定したらWarning: Using UNSAFE_componentWillMount in strict mode is not recommended and may indicate bugs in your code.と怒られた](https://qiita.com/akifumii/items/5779955e2227eeca0a9b)
 - [2022年版：OGPの正しい設定方法まとめ。確認方法や画像サイズも](https://webdesign-trends.net/entry/12993)
 
+## faviconとOG画像の画像形式について
+faviconはSVGを使う。OG画像はJPG, PNG, WEBP, GIFのいずれかを使う（SVGはサポート外）
+
 # Highcharts
 公式：https://www.highcharts.com/docs/chart-concepts/understanding-highcharts
 
