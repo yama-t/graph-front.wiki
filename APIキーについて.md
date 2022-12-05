@@ -1,5 +1,6 @@
 # RESAS APIの登録
 RESAS APIを使うには登録が必要。
+
 https://opendata.resas-portal.go.jp/
 
 登録するとAPIキーが発行され、ログイン後の画面で確認できる。
