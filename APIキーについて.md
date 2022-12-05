@@ -28,7 +28,7 @@ const apiKey = import.meta.env.VITE_RESAS_API_KEY;
 
 ## デプロイ時
 このリポジトリのSecretsにVITE_RESAS_API_KEYの環境変数を登録している（Settings → Secrets → Actions）  
-デプロイ時にGitHub Actionsの設定でSecretsを読み込み、その値を.envに追記して使用している。
+デプロイ時に[GitHub Actionsの設定](https://github.com/yama-t/graph-front/blob/master/.github/workflows/pages.yml)でSecretsを読み込み、その値を.envに追記して使用している。
 
 ```yaml
 - name: Build
